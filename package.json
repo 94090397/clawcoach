@@ -1,0 +1,12 @@
+{
+  "name": "clawcoach",
+  "version": "1.0.0",
+  "description": "AI Fitness Coach skill for OpenClaw — workout plans, progress tracking, and motivation",
+  "bin": { "clawcoach": "./bin/cli.js" },
+  "files": ["bin/", "skill/", "data/", "templates/", "SKILL.md"],
+  "keywords": ["openclaw", "fitness", "workout", "exercise", "health", "ai-agent", "motivation", "training"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/94090397/clawcoach" },
+  "funding": { "type": "custom", "url": "https://afdian.com/a/clawcoach" },
+  "engines": { "node": ">=18.0.0" }
+}

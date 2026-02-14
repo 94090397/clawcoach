@@ -1,0 +1,73 @@
+{
+  "meta": { "version": "1.0.0" },
+  "workoutTypes": {
+    "strength": { "name": "Strength Training", "emoji": "💪", "description": "Build muscle and power" },
+    "cardio": { "name": "Cardio", "emoji": "🏃", "description": "Improve endurance and heart health" },
+    "flexibility": { "name": "Flexibility", "emoji": "🧘", "description": "Stretch and recover" },
+    "hiit": { "name": "HIIT", "emoji": "⚡", "description": "High intensity interval training" },
+    "core": { "name": "Core", "emoji": "🔥", "description": "Abs and stability" }
+  },
+  "exercises": {
+    "strength": [
+      { "id": "pushups", "name": "Push-ups", "emoji": "💪", "muscle": "chest", "difficulty": 1 },
+      { "id": "squats", "name": "Squats", "emoji": "🦵", "muscle": "legs", "difficulty": 1 },
+      { "id": "lunges", "name": "Lunges", "emoji": "🏃", "muscle": "legs", "difficulty": 1 },
+      { "id": "plank", "name": "Plank", "emoji": "🧱", "muscle": "core", "difficulty": 1 },
+      { "id": "dumbbell_rows", "name": "Dumbbell Rows", "emoji": "🏋️", "muscle": "back", "difficulty": 2 },
+      { "id": "shoulder_press", "name": "Shoulder Press", "emoji": "🙆", "muscle": "shoulders", "difficulty": 2 },
+      { "id": "deadlift", "name": "Deadlift", "emoji": "🏋️", "muscle": "full_body", "difficulty": 3 },
+      { "id": "bench_press", "name": "Bench Press", "emoji": "💪", "muscle": "chest", "difficulty": 3 }
+    ],
+    "cardio": [
+      { "id": "jumping_jacks", "name": "Jumping Jacks", "emoji": "🌟", "difficulty": 1 },
+      { "id": "high_knees", "name": "High Knees", "emoji": "🦵", "difficulty": 1 },
+      { "id": "burpees", "name": "Burpees", "emoji": "💀", "difficulty": 2 },
+      { "id": "mountain_climbers", "name": "Mountain Climbers", "emoji": "⛰️", "difficulty": 2 },
+      { "id": "jump_rope", "name": "Jump Rope", "emoji": "⏭️", "difficulty": 1 },
+      { "id": "box_jumps", "name": "Box Jumps", "emoji": "📦", "difficulty": 2 }
+    ],
+    "flexibility": [
+      { "id": "hamstring_stretch", "name": "Hamstring Stretch", "emoji": "🦵", "difficulty": 1 },
+      { "id": "quad_stretch", "name": "Quad Stretch", "emoji": "🦵", "difficulty": 1 },
+      { "id": "shoulder_roll", "name": "Shoulder Rolls", "emoji": "🙆", "difficulty": 1 },
+      { "id": "cat_cow", "name": "Cat-Cow Stretch", "emoji": "🐱🐄", "difficulty": 1 },
+      { "id": "child_pose", "name": "Child's Pose", "emoji": "🧒", "difficulty": 1 },
+      { "id": "hip_opener", "name": "Hip Opener", "emoji": "🦵", "difficulty": 1 }
+    ],
+    "hiit": [
+      { "id": "sprint", "name": "Sprint", "emoji": "🏃💨", "difficulty": 2 },
+      { "id": "kettlebell_swing", "name": "Kettlebell Swing", "emoji": "🏋️", "difficulty": 2 },
+      { "id": "battle_ropes", "name": "Battle Ropes", "emoji": "🌊", "difficulty": 3 },
+      { "id": "box_squats", "name": "Jump Squats", "emoji": "🦵", "difficulty": 2 }
+    ],
+    "core": [
+      { "id": "crunches", "name": "Crunches", "emoji": "💪", "difficulty": 1 },
+      { "id": "leg_raises", "name": "Leg Raises", "emoji": "🦵", "difficulty": 2 },
+      { "id": "russian_twist", "name": "Russian Twist", "emoji": "🔄", "difficulty": 2 },
+      { "id": "dead_bug", "name": "Dead Bug", "emoji": "🐛", "difficulty": 1 },
+      { "id": "bicycle_crunches", "name": "Bicycle Crunches", "emoji": "🚴", "difficulty": 1 }
+    ]
+  },
+  "goals": {
+    "weight_loss": { "name": "Weight Loss", "emoji": "⚖️", "focus": ["cardio", "hiit"] },
+    "muscle_gain": { "name": "Muscle Gain", "emoji": "💪", "focus": ["strength"] },
+    "endurance": { "name": "Endurance", "emoji": "🏃", "focus": ["cardio", "hiit"] },
+    "flexibility": { "name": "Flexibility", "emoji": "🧘", "focus": ["flexibility"] },
+    "general_fitness": { "name": "General Fitness", "emoji": "❤️", "focus": ["strength", "cardio", "flexibility"] }
+  },
+  "levels": {
+    "beginner": { "name": "Beginner", "workoutsPerWeek": 3, "sessionLength": 20 },
+    "intermediate": { "name": "Intermediate", "workoutsPerWeek": 4, "sessionLength": 35 },
+    "advanced": { "name": "Advanced", "workoutsPerWeek": 5, "sessionLength": 50 }
+  },
+  "motivation": [
+    "Every rep counts! Keep pushing! 💪",
+    "You're stronger than you think! 🔥",
+    "Progress, not perfection! 📈",
+    "One workout at a time! ⏱️",
+    "Your future self will thank you! 🙏",
+    "Sweat is just fat crying! 😅",
+    "No excuses, only results! 🎯",
+    "Champions are made when nobody's watching! 👑"
+  ]
+}
